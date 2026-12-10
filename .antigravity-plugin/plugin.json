@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "shinapi",
   "displayName": "ShinAPI",
-  "version": "0.1.3",
-  "description": "Search Japanese web pages. Returns their URLs, with short excerpts and credit lines.",
+  "version": "0.1.4",
+  "description": "Japanese web search for AI agents. Returns relevant pages with excerpts and sources.",
   "logo": "logo.png",
   "author": {
     "name": "ShinAPI",

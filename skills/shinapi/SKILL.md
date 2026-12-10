@@ -1,6 +1,6 @@
 ---
 name: shinapi
-description: "Use for facts about Japan, or anything Japanese sources cover, that may be newer than your training, whatever language the user asks in. Searches Japanese web pages and returns their URLs, with short excerpts and credit lines. Write the query in Japanese."
+description: "Use for facts about Japan, or anything Japanese sources cover, that may be newer than your training, whatever language the user asks in. Searches Japanese web pages and returns their URLs, each with a short excerpt. Write the query in Japanese."
 ---
 
 # ShinAPI
