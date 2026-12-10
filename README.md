@@ -1,6 +1,6 @@
 # ShinAPI for Antigravity
 
-Search Japanese web pages. Returns passages with their URLs and credit lines.
+Search Japanese web pages. Returns their URLs, with short excerpts and credit lines.
 
 This plugin gives Antigravity's agent the `japanese_web_search` tool of ShinAPI's MCP server at https://api.shinapi.com/mcp, and the
 `shinapi` skill, which tells it when to search and what an answer means. It needs no key: the first search
